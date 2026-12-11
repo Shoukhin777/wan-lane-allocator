@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "name": "wan-lane-allocator",
+  "title": "WAN Lane Allocator",
+  "summary": "Divide a bandwidth request proportionally across multiple WAN links while respecting each link's capacity.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py 300 100 200 300",
+    "inputs": "Integer demand and lane capacities in a common unit",
+    "outputs": "Per-lane allocation and unallocated demand",
+    "documentation": "README.md",
+    "limitations": "A planning calculation, not bonding, routing or measured throughput."
+  },
+  "source_files": [
+    "tool.py"
+  ],
+  "test_files": [
+    "test_tool.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "bandwidth",
+    "load-balancing",
+    "multiwan",
+    "networking",
+    "python",
+    "unlimitedbd-labs",
+    "open-source",
+    "automation",
+    "offline-tools"
+  ],
+  "hashtags": [
+    "#Bandwidth",
+    "#LoadBalancing",
+    "#Multiwan",
+    "#Networking",
+    "#Python",
+    "#UnlimitedbdLabs",
+    "#OpenSource",
+    "#Automation",
+    "#OfflineTools"
+  ],
+  "discovery_text": "Divide a bandwidth request proportionally across multiple WAN links while respecting each link's capacity. Inputs: Integer demand and lane capacities in a common unit. Outputs: Per-lane allocation and unallocated demand. Limits: A planning calculation, not bonding, routing or measured throughput.",
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not an execution authorization or a standardized tool schema"
+}
