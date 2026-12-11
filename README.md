@@ -4,7 +4,7 @@ Created and owned by Shoukhin.
 
 Allocate a requested integer bandwidth budget across measured WAN lane capacities without oversubscription.
 
-## Usage (Python 3.9+)
+## Usage (Python 3.10+)
 
 ```sh
 python3 tool.py 300 100 200 300
